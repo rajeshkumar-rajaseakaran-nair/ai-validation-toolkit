@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "AI Validation Toolkit (aivt)"
+version: 0.1.0
+date-released: 2026-12-29
+license: MIT
+authors:
+  - family-names: "Rajaseakaran Nair"
+    given-names: "Rajeshkumar"
+    orcid: "https://orcid.org/0009-0008-8407-3659"
+keywords:
+  - AI validation
+  - LLM testing
+  - metamorphic testing
+  - AI agents
+  - hallucination detection

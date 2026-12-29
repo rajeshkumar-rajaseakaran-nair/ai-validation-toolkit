@@ -1,0 +1,2 @@
+# No runtime dependencies. For development:
+pytest>=7
